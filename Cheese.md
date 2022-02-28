@@ -1,6 +1,4 @@
-![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/item/cheese.png)
-
-|||
+|Image|![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/item/cheese.png)|
 |-|-|
 |Stack|64|
 |Hunger restored|1|
