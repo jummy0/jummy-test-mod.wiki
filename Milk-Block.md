@@ -4,6 +4,8 @@
 |Stack|64|
 |Hardness|1|
 |Blast resistance|1|
+|Tool|None|
+|Tool tier|None|
 # Crafting
 9× [Milk](Milk) → Milk Block
 
