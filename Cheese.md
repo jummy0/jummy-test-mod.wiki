@@ -1,4 +1,8 @@
 ![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/item/cheese.png)
+
+Stack: 64
+Hunger: 1
+Saturation: 0.2
 # Crafting
 Cheese Block → 4× Cheese
 
