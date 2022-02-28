@@ -3,7 +3,7 @@
 |-|-|
 |Stack|64|
 # Crafting
-[Milk Block](Milk Block) → 9× Milk
+[Milk Block](Milk-Block) → 9× Milk
 
 Milk Bucket → Milk + Bucket
 
