@@ -1,4 +1,4 @@
-![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/blocks/milk_block.png)
+![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/items/milk.png)
 |||
 |-|-|
 |Stack|64|
