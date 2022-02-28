@@ -1,0 +1,25 @@
+![](https://github.com/jummy0/jummy-test-mod/blob/master/src/main/resources/assets/jummy/textures/item/cheese.png)
+# Crafting
+Cheese Block → 4× Cheese
+
+Milk → 4× Cheese
+
+Secret Cheese Block → 4× Cheese
+
+***
+
+Blue Dye + Cheese → Blue Cheese
+
+4× Cheese → Cheese Block<br>
+`c` `c`<br>
+`c` `c`<br>
+
+Cheese + Stick → Cheese Stick
+
+8× Cheese → Secret Cheese Block<br>
+`c` `c` `c`<br>
+`c` `.` `c`<br>
+`c` `c` `c`<br>
+
+String + Cheese → String Cheese
+
