@@ -9,7 +9,7 @@ Milk Bucket → Milk + Bucket
 
 ***
 
-Milk → 4× [](Cheese)
+Milk → 4× [Cheese](Cheese)
 
 9× Milk → Milk Block
 
